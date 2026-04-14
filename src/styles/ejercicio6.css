@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100vh;
+  background-color: white;
+  font-family: Arial, sans-serif;
+}
+
+.pagina6 {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; /* apila los elementos verticalmente */
+}
+
+/* Barra superior — gris claro con texto "Personal Trainer" */
+.top-nav {
+  display: flex;
+  justify-content: space-between; /* empuja "Personal Trainer" a la izq e "History" a la der */
+  align-items: center;
+  padding: 10px 16px;
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.top-nav-titulo {
+  font-size: 16px;
+  color: #2c8c99;           /* azul verdoso como en el diseño */
+  font-weight: bold;
+}
+
+.top-nav-history {
+  font-size: 13px;
+  color: #999;
+  cursor: pointer;
+}
+
+/* Barra secundaria — azul con los botones de acción */
+.sub-nav {
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  background-color: #1a9bba;
+  gap: 16px;
+}
+
+.sub-nav-item {
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 3px;
+}
+
+.sub-nav-item:hover {
+  background-color: rgba(255,255,255,0.2);
+  /* rgba: color con transparencia — el 0.2 es la opacidad (0=transparente, 1=sólido) */
+}
+
+.sub-nav-item.home {
+  background-color: rgba(255,255,255,0.15);
+}
+
+/* Contenedor de la fila inferior: LeftNav + ContentArea */
+.cuerpo6 {
+  display: flex;
+  flex: 1;                  /* ocupa todo el espacio vertical restante */
+}
+
+/* Navegación lateral izquierda — azul */
+.left-nav {
+  width: 160px;
+  background-color: #1a9bba;
+  padding: 10px 0;
+  flex-shrink: 0;
+  min-height: 400px;
+}
+
+/* Cada item del menú lateral */
+.left-nav-item {
+  padding: 10px 16px;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  margin: 4px 8px;
+  border-radius: 3px;
+  background-color: #c0392b;  /* rojo como en el diseño para Workouts y Exercises */
+  text-align: center;
+}
+
+.left-nav-item:hover {
+  background-color: #e74c3c;
+}
+
+/* Área de contenido principal — blanca y vacía */
+.content-area {
+  flex: 1;
+  padding: 20px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  font-size: 14px;
+  border: 1px solid #eee;
+}

@@ -1,0 +1,68 @@
+/* Fondo general de la página */
+body {
+    background-color: #e8e8f0;  /* color lavanda claro como en el taller */
+    min-height: 100vh;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.pagina3 {
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 20px auto;
+    border: 1px solid #ccc;
+    background-color: white;  /* ← fondo blanco, el fondo negro es del body */
+}
+
+.header3 {
+    padding: 16px;
+    font-size: 14px;
+    font-style: italic;
+    color: #555;
+    border-bottom: 1px solid #ccc;
+}
+
+.galeria {
+    display: flex;
+    flex-direction: row;   /* miniaturas a la izq, imagen a la der */
+    padding: 10px;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.miniaturas {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex-shrink: 0;        /* ← evita que la columna de miniaturas se comprima */
+}
+
+.miniatura {
+    width: 80px;
+    height: 60px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 4px;
+}
+
+.miniatura.activa {
+    border-color: #1a9bba;
+}
+
+.imagen-principal {
+    flex: 1;               /* ocupa el espacio restante */
+    height: 220px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+}

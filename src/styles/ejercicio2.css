@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*el pading ajusta el elemento*/
+}
+
+.pagina2 {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 20px auto;
+    border: 1px solid #999;
+}
+
+.cabecera{
+    background-color: #ccc;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+    border-bottom: 1px solid #999;
+}
+
+/*Contenedor para las tres columnas*/
+.cuerpo2 {
+    display: flex;
+    min-height: 200px; /*altura mínima para ver las columnas*/
+}
+
+.menu{
+    width: 120px;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    border-right: 1px solid #999;
+}
+
+.contenidos{
+    flex: 1;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    border-right: 1px solid #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lateral{
+    width: 150px;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pie-pagina{
+    background-color: #ccc;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+    border-top: 1px solid #999;
+}

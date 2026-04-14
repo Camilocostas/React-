@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+/* Layout principal: sidebar izq + contenido der */
+.pagina8 {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 200px;
+  background: linear-gradient(180deg, #4fc3f7, #0288d1);
+  /* linear-gradient: degradado de arriba (azul claro) a abajo (azul oscuro) */
+  padding: 16px 0;
+  flex-shrink: 0;
+}
+
+.sidebar-marca {
+  padding: 12px 16px 20px;
+  font-size: 14px;
+  color: white;
+}
+
+.sidebar-marca span {
+  font-weight: bold;
+  color: #1a237e;    /* "Asset" en azul oscuro */
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.sidebar-item:hover {
+  background-color: rgba(255,255,255,0.2);
+}
+
+/* Item activo — Dashboard */
+.sidebar-item.activo {
+  background-color: rgba(255,255,255,0.25);
+  font-weight: bold;
+}
+
+/* Badge "10 New" en Requests */
+.badge {
+  background-color: #fdd835;   /* amarillo */
+  color: #333;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/* ===== MAIN CONTENT ===== */
+.main-content8 {
+  flex: 1;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+/* ===== DASHBOARD HEADER ===== */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dashboard-header h1 {
+  font-size: 20px;
+  color: #333;
+  font-weight: normal;
+}
+
+.stats-cards {
+  display: flex;
+  gap: 10px;
+}
+
+/* ===== STATS CARD ===== */
+.stats-card {
+  padding: 10px 16px;
+  border-radius: 6px;
+  color: white;
+  text-align: center;
+  min-width: 80px;
+}
+
+.stats-card-numero {
+  font-size: 22px;
+  font-weight: bold;
+  display: block;
+}
+
+.stats-card-label {
+  font-size: 11px;
+  display: block;
+  opacity: 0.9;
+}
+
+/* ===== CHART SECTION ===== */
+.chart-section {
+  background-color: white;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.chart-section h3 {
+  font-size: 13px;
+  color: #666;
+  font-weight: normal;
+  margin-bottom: 16px;
+}
+
+/* Gráfico de torta simulado con CSS */
+.chart-pie {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.pie {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  /* conic-gradient divide el círculo en sectores por porcentaje */
+  background: conic-gradient(
+    #66bb6a 0% 29%,    /* verde — Assigned 29% */
+    #42a5f5 29% 58%,   /* azul — In-repair 29% */
+    #ab47bc 58% 73%,   /* morado — Ordered 15% */
+    #ffca28 73% 100%   /* amarillo — Pending 27% */
+  );
+}
+
+/* Leyenda del gráfico */
+.chart-legend {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: #555;
+}
+
+.legend-color {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}

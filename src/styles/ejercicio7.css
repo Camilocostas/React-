@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+.pagina7 {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Navbar azul oscuro */
+.navbar7 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3f51b5;   /* azul material design */
+  padding: 0 16px;
+  height: 48px;
+}
+
+.navbar7-marca {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Links de navegación a la derecha */
+.navbar7-links {
+  display: flex;
+  gap: 4px;
+}
+
+.navbar7-link {
+  color: white;
+  font-size: 13px;
+  padding: 6px 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 3px;
+}
+
+.navbar7-link:hover {
+  background-color: rgba(255,255,255,0.15);
+}
+
+/* Área del botón Add Post — centrado */
+.add-post-area {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+
+.btn-add-post {
+  background-color: #3f51b5;
+  color: white;
+  border: none;              /* quita el borde default de los botones */
+  padding: 8px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-add-post:hover {
+  background-color: #303f9f;  /* azul más oscuro al hacer hover */
+}
+
+/* Contenedor de la tabla */
+.post-table {
+  margin: 0 20px;
+  background-color: white;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+  /* box-shadow: sombra — eje-x eje-y difuminado color */
+  padding: 20px;
+}
+
+.post-table h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+/* Tabla ocupa todo el ancho */
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  /* border-collapse: colapsa los bordes de celdas adyacentes en uno solo */
+}
+
+/* Encabezado de la tabla */
+.tabla-header {
+  border-bottom: 1px solid #ddd;
+}
+
+.tabla-header th {
+  text-align: left;          /* texto alineado a la izquierda */
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #666;
+  font-weight: normal;
+}
+
+/* Cada fila de datos */
+.tabla-fila td {
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #333;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.tabla-fila:hover {
+  background-color: #fafafa;
+}
+
+/* Botón eliminar */
+.btn-eliminar {
+  background: none;          /* sin fondo */
+  border: none;
+  cursor: pointer;
+  color: #666;
+  font-size: 16px;
+  padding: 2px 6px;
+}
+
+.btn-eliminar:hover {
+  color: #e74c3c;            /* rojo al hacer hover */
+}

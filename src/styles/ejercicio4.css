@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.pagina4 {
+    font-family: Georgia, serif;
+    width: 100%;              /* ← ocupa todo el ancho disponible */
+    padding: 20px;
+}
+
+.titulo-weather {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.tabs {
+    display: flex;
+    gap: 0;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.tab {
+    cursor: pointer;
+    color: #1a0dab;
+    padding: 2px 6px;
+}
+
+.tab-separador {
+    color: #999;
+    padding: 2px 0;
+}
+
+.tab.activo {
+    color: #222;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.imagen-clima {
+    width: 100%;              /* ← todo el ancho */
+    height: calc(100vh - 80px); /* ← toda la altura de pantalla menos el header */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+    border-radius: 0;         /* ← sin bordes redondeados */
+}

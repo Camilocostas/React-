@@ -1,0 +1,65 @@
+/* Contenedor ppal de toda la pagina */
+.pagina{
+    font-family: Arial, sans-serif;
+    max-width: 800px; /*ancho maximo*/
+    margin: 0 auto; /*para centrar la pagina*/
+    border: 1px solid #ccc; /*borde de la pagina*/
+}
+
+/*encabezado superior azul =  Header*/
+.header{
+    background-color: #1a9bba;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold; 
+}
+
+/* Contenedor de las 3 columnas ppales*/
+.cuerpo{
+    display: flex; /*para colocar las columnas una al lado de la otra*/
+}
+
+/* Columna izquierda = Contact*/
+.contact{
+    width: 120px; /*ancho fijo para la columna*/
+    padding: 10px;
+    color: #c0392b;
+    font-weight: bold;
+    border-right: 1px solid #ccc; /*borde derecho para separar de la columna central*/
+}
+
+/* Columna central = Main */
+.main-content{
+    flex:1; /*para que ocupe el espacio restante entre las columnas*/
+    padding: 10px;
+    border-right: 1px solid #ccc;
+}
+
+.main-content h2{
+    font-size: 16px;;
+    color: #333;
+}
+
+.main-content p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.5; /*espaciado entre lineas para mejorar lectura*/
+}
+
+/* Columna derecha = Aside/News */
+.news{
+    width: 100px;
+    padding: 10px;
+    color: #c0392b;
+    font-weight: bold;
+}
+
+/* Pie de pagina */
+.footer{
+    background-color: #f0f0f0;
+    padding: 8px 10px;
+    font-size: 12px;
+    color: #555;
+    border-top: 1px solid #ccc; /*borde superior para separar del contenido*/
+}

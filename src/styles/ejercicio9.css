@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100vh;
+  background-color: white;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #333;
+}
+
+.pagina9 {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: white;
+}
+
+/* ===== HEADER ===== */
+.header9 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+.header9-logo {
+  font-size: 20px;
+  color: #2980b9;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.header9-buscar {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.header9-buscar input {
+  padding: 4px 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.header9-buscar button {
+  padding: 4px 10px;
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar9 {
+  display: flex;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  padding: 0 16px;
+}
+
+.navbar9-item {
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #2980b9;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.navbar9-item:hover {
+  color: #1a5276;
+}
+
+/* ===== CUERPO — 3 COLUMNAS ===== */
+.cuerpo9 {
+  display: flex;
+  gap: 0;
+  padding: 12px;
+  align-items: flex-start;
+}
+
+/* ===== SIDEBAR IZQUIERDO ===== */
+.sidebar-izq {
+  width: 160px;
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+
+.sidebar-izq h3 {
+  font-size: 13px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 4px;
+}
+
+.sidebar-izq-link {
+  display: block;
+  color: #666;
+  font-size: 12px;
+  margin-bottom: 2px;
+  cursor: pointer;
+}
+
+.sidebar-izq-link:hover {
+  color: #2980b9;
+  text-decoration: underline;
+}
+
+.sidebar-izq-fecha {
+  color: #999;
+  font-size: 11px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.sidebar-publicidad {
+  margin-top: 16px;
+  font-size: 12px;
+  color: #333;
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 4px;
+  margin-bottom: 6px;
+}
+
+/* ===== ARTICLE LIST ===== */
+.article-list {
+  flex: 1;
+  margin-right: 12px;
+}
+
+/* ===== ARTICLE ===== */
+.article {
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.article h2 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.article-body {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.article-img {
+  width: 80px;
+  height: 60px;
+  background-color: #bbb;  /* placeholder de imagen */
+  flex-shrink: 0;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #777;
+}
+
+.article p {
+  font-size: 12px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.article-leer {
+  font-size: 12px;
+  color: #2980b9;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* ===== SIDEBAR DERECHO ===== */
+.sidebar-der {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.sidebar-der-item {
+  background-color: #2980b9;
+  color: white;
+  font-size: 12px;
+  padding: 6px 10px;
+  margin-bottom: 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.sidebar-der-texto {
+  font-size: 11px;
+  color: #555;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.sidebar-der-leer {
+  font-size: 11px;
+  color: #2980b9;
+  cursor: pointer;
+  text-decoration: underline;
+  display: block;
+  margin-bottom: 12px;
+}
+
+/* ===== FOOTER ===== */
+.footer9 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  border-top: 1px solid #ddd;
+  background-color: #f9f9f9;
+  font-size: 11px;
+  color: #666;
+}
+
+.footer9-links {
+  display: flex;
+  gap: 12px;
+}
+
+.footer9-link {
+  color: #2980b9;
+  cursor: pointer;
+  text-decoration: underline;
+}
