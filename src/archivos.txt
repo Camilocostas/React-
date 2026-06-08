@@ -2,7 +2,6 @@
 // Importamos los 5 componentes que creamos
 // El "./" significa "en la misma carpeta o subcarpeta desde src/"
 import Header from './components/Header'
-import Contact from './components/Contact'
 import MainContent from './components/MainContent'
 import News from './components/News'
 import Footer from './components/Footer'

@@ -1,4 +1,3 @@
-// Recibe titulo y texto como props
 function PostContent({ titulo, texto }) {
   return (
     <div className="post-content">

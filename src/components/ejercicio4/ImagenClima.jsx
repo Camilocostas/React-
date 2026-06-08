@@ -1,12 +1,11 @@
-// Recibe el tab activo y muestra su color y nombre
 function ImagenClima({ tabActivo }) {
   return (
-    <div
-      className="imagen-clima"
-      style={{ backgroundColor: tabActivo.color }}
-      // El color cambia según qué tab esté activo
-    >
-      {tabActivo.nombre}
+    <div className="imagen-clima">
+      <img 
+        src={tabActivo.imagen} 
+        alt={tabActivo.nombre}
+        style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+      />
     </div>
   )
 }

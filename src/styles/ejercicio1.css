@@ -1,4 +1,10 @@
 /* Contenedor ppal de toda la pagina */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
 .pagina{
     font-family: Arial, sans-serif;
     max-width: 800px; /*ancho maximo*/
@@ -7,26 +13,28 @@
 }
 
 /*encabezado superior azul =  Header*/
-.header{
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     background-color: #1a9bba;
     color: white;
     padding: 10px;
+    border-bottom: 1px solid #0e7a96;
+}
+
+.header-titulo {
     font-size: 20px;
-    font-weight: bold; 
+    font-weight: bold;
+}
+
+.header-contact {
+    font-size: 14px;
 }
 
 /* Contenedor de las 3 columnas ppales*/
 .cuerpo{
     display: flex; /*para colocar las columnas una al lado de la otra*/
-}
-
-/* Columna izquierda = Contact*/
-.contact{
-    width: 120px; /*ancho fijo para la columna*/
-    padding: 10px;
-    color: #c0392b;
-    font-weight: bold;
-    border-right: 1px solid #ccc; /*borde derecho para separar de la columna central*/
 }
 
 /* Columna central = Main */
@@ -38,7 +46,7 @@
 
 .main-content h2{
     font-size: 16px;;
-    color: #333;
+    color: #8b8787;
 }
 
 .main-content p {
@@ -48,18 +56,30 @@
 }
 
 /* Columna derecha = Aside/News */
-.news{
+.contact {
+    width: 120px;
+    padding: 10px;
+    background-color: #ff9900;
+    color: black;
+    font-weight: bold;
+    border-right: 1px solid #ccc;
+}
+
+.news {
     width: 100px;
     padding: 10px;
-    color: #c0392b;
+    color: black;
+    background-color: #ff9900;
+    Background-color: #dbeb7f;
     font-weight: bold;
 }
 
 /* Pie de pagina */
-.footer{
-    background-color: #f0f0f0;
+.footer {
+    background-color: #1a9bba;
     padding: 8px 10px;
     font-size: 12px;
-    color: #555;
-    border-top: 1px solid #ccc; /*borde superior para separar del contenido*/
+    color: #ffffff;
+    border-top: 1px solid #ccc;
+    text-align: left;  /* ← cambiar de center a left */
 }

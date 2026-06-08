@@ -3,14 +3,13 @@ import "../../styles/ejercicio4.css"
 
 import Titulo from './Titulo'
 import Tabs from './Tabs'
-import ImagenClima from './ImagenClima'   // ← faltaba este import
+import ImagenClima from './ImagenClima'
 
-// Importamos las imágenes — el nombre que pongas aquí es el que usas abajo
+// Importar las imágenes desde src/assets
 import imgAfrica from '../../assets/Africa.jpg'
 import imgAustralia from '../../assets/Australia.webp'
 import imgSudamerica from '../../assets/South_America.jpg'
 
-// UN solo array continentes — con nombre, color e imagen
 const continentes = [
   { id: 1, nombre: 'Africa',        color: '#c0392b', imagen: imgAfrica },
   { id: 2, nombre: 'Australia',     color: '#e67e22', imagen: imgAustralia },
