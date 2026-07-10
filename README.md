@@ -1,16 +1,64 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# React — Composición de Componentes
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+</div>
 
-## React Compiler
+## 📋 Descripción
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Proyecto de aprendizaje con 9 ejercicios progresivos de composición de componentes en React. Cada ejercicio explora un patrón de layout de página (header/footer/sidebar/contenido) usando componentes funcionales, props y técnicas de layout con CSS (Flexbox).
 
-## Expanding the ESLint configuration
+## 🛠️ Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** 19.2.4
+- **Vite** 8.0
+- **ESLint** con plugins de React hooks/refresh
+
+## 🎯 Ejercicios incluidos
+
+| Ejercicio | Patrón de layout |
+|---|---|
+| 1 | Layout de 3 columnas (Header, MainContent, News, Contact, Footer) |
+| 2 | Header + sidebar + contenido (Cabecera, Menu, Contenidos, Lateral, PiePagina) |
+| 3 | Galería (Header3, Galeria) |
+| 4 | App de un solo componente (Weather) |
+| 5 | Estilo blog (Navbar, Post) |
+| 6 | Doble navegación + sidebar (TopNav, SubNav, LeftNav, ContentArea) |
+| 7 | Interfaz tipo CRUD (Navbar, AddPost, PostTable) |
+| 8 | Sidebar + contenido principal (Sidebar, MainContent) |
+| 9 | Layout complejo con doble sidebar (Header9, Navbar9, SidebarIzq, ArticleList, SidebarDer, Footer9) |
+
+## 📦 Instalación y ejecución
+
+```bash
+git clone https://github.com/Camilocostas/React-.git
+cd React-
+npm install
+npm run dev
+```
+
+Servidor de desarrollo disponible en `http://localhost:5173`.
+
+## 🔄 Cómo cambiar entre ejercicios
+
+Solo un ejercicio está activo a la vez. Para ver otro:
+
+1. Abre `src/App.jsx`
+2. Comenta el ejercicio activo actual
+3. Descomenta el ejercicio que quieras ver
+
+## 🗂️ Estructura
+
+```
+src/
+├── components/
+│   ├── ejercicio1/ ... ejercicio9/    # Un subdirectorio por ejercicio
+├── styles/
+│   ├── ejercicio1.css ... ejercicio9.css
+├── App.jsx        # Alterna entre los 9 ejercicios (comentar/descomentar)
+├── main.jsx        # Punto de entrada (React 19 + StrictMode)
+└── index.css        # Estilos globales
+```
